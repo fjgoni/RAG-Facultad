@@ -1,0 +1,9 @@
+PyMuPDF>=1.24.0
+sentence-transformers>=3.0.0
+numpy>=1.26.0
+requests>=2.31.0
+tqdm>=4.66.0
+streamlit>=1.37.0
+# GPU support - instalar torch con CUDA antes de este requirements:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1.0
